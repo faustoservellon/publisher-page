@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fausto Servellón — InDesign & Illustrator Tools</title>
+<meta name="description" content="Herramientas de productividad para Adobe InDesign e Illustrator. Bullet Master Aligner y más.">
+<style>
+  :root {
+    --bg: #0e1116;
+    --bg-alt: #161b22;
+    --text: #f0f2f5;
+    --text-dim: #9aa4b2;
+    --accent: #7fa8f5;
+    --accent-2: #a9c6ff;
+    --border: #262c36;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  header.site {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  header.site .wrap { display: flex; align-items: center; justify-content: space-between; }
+  .brand { font-weight: 700; font-size: 1.05rem; letter-spacing: 0.2px; }
+  .brand span { color: var(--accent-2); }
+  nav.site a {
+    color: var(--text-dim);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.92rem;
+  }
+  nav.site a:hover { color: var(--text); }
+
+  .hero-shot {
+    width: 100%;
+    display: block;
+  }
+
+  section { padding: 56px 0; }
+  section.tight { padding: 40px 0; }
+
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.4rem; margin: 0 0 16px; }
+  p.lead { color: var(--text-dim); font-size: 1.05rem; max-width: 640px; }
+
+  .badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 20px 0; }
+  .badge {
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+  }
+
+  .feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+    margin-top: 24px;
+  }
+  .feature {
+    background: var(--bg-alt);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    font-size: 0.92rem;
+    color: var(--text-dim);
+  }
+  .feature strong { color: var(--text); display: block; margin-bottom: 4px; font-size: 0.95rem; }
+
+  .divider { border-top: 1px solid var(--border); }
+
+  .coming-soon {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: var(--text-dim);
+    font-size: 0.95rem;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+
+  footer.site {
+    border-top: 1px solid var(--border);
+    padding: 32px 0 48px;
+    color: var(--text-dim);
+    font-size: 0.88rem;
+  }
+  footer.site a { color: var(--accent-2); text-decoration: none; }
+  footer.site a:hover { text-decoration: underline; }
+  footer.site .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+  @media (max-width: 600px) {
+    h1 { font-size: 1.6rem; }
+    section { padding: 40px 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Fausto <span>Servellón</span></div>
+    <nav class="site">
+      <a href="#bullet-master">Bullet Master Aligner</a>
+      <a href="#contact">Contacto</a>
+      <a href="../index.html">English</a>
+    </nav>
+  </div>
+</header>
+
+<img class="hero-shot" src="../assets/bullet-master-hero.png" alt="Bullet Master Aligner — panel de InDesign">
+
+<section class="tight" id="bullet-master">
+  <div class="wrap">
+    <h1>Bullet Master Aligner</h1>
+    <p class="lead">
+      Sangrías francesas perfectas para viñetas nativas y manuales — medidas desde el glifo real, alineadas en un clic.
+    </p>
+
+    <div class="badge-row">
+      <span class="badge">Adobe InDesign · Panel UXP + Script clásico</span>
+      <span class="badge">InDesign 2025 (v20.0)+ y CC (2014)+</span>
+      <span class="badge">macOS y Windows</span>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <strong>7 operaciones de un clic</strong>
+        Alinear viñeta simple o en bloque, sub-párrafos, subordinar, normalizar y resetear indentaciones.
+      </div>
+      <div class="feature">
+        <strong>Nativas y manuales por igual</strong>
+        Alinea viñetas automáticas de InDesign y viñetas escritas a mano al mismo borde limpio.
+      </div>
+      <div class="feature">
+        <strong>Ajuste fino en vivo</strong>
+        Controles en milímetros para mover el bloque completo o solo el texto, con precisión exacta.
+      </div>
+      <div class="feature">
+        <strong>Un solo Deshacer</strong>
+        Toda la operación se revierte con un Ctrl/Cmd+Z, incluso en decenas de párrafos a la vez.
+      </div>
+      <div class="feature">
+        <strong>Funciona en tablas</strong>
+        No solo en marcos de texto — también dentro de celdas de tabla.
+      </div>
+      <div class="feature">
+        <strong>100% local</strong>
+        Sin conexión a internet ni servicios externos. Todo corre dentro de InDesign.
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="tight">
+  <div class="wrap">
+    <h2>Próximamente</h2>
+    <div class="coming-soon">
+      <span class="dot"></span>
+      Más herramientas de productividad para InDesign e Illustrator, en desarrollo.
+    </div>
+  </div>
+</section>
+
+<footer class="site" id="contact">
+  <div class="wrap">
+    <div class="foot-row">
+      <div>© 2026 Fausto Servellón</div>
+      <div>
+        <a href="#" id="contactLink">Enviar correo</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/faustoservellon" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var user = ['faustoservellon', '+', 'bulletmaster'].join('');
+  var domain = ['gmail', '.', 'com'].join('');
+  var addr = user + '@' + domain;
+  var link = document.getElementById('contactLink');
+  link.href = 'mailto:' + addr;
+  link.textContent = addr;
+})();
+</script>
+
+</body>
+</html>
